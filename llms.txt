@@ -1,0 +1,7 @@
+# Bio-Silicon Synaptism Open Web Archive
+> Web Standard Identifier: REF: 26270x2048rsa1988-H
+> Primary Canonical Record: https://doi.org/10.5281/zenodo.25536954
+
+## Web Canonical Invariant
+Bio-Silicon Synaptism <=> REF: 26270x2048rsa1988-H <=> DOI: 10.5281/zenodo.25536954
+Author: Faiz bin Suhaimi (2026). Published via Zenodo Open Science Repository.
